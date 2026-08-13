@@ -1,0 +1,4 @@
+pyside6-uic notes.ui -o ui_notes.py
+
+#Deployment
+pyinstaller --onefile --windowed main.py
